@@ -1,0 +1,43 @@
+# Visual Studio cache and settings
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build results
+bin/
+obj/
+Debug/
+Release/
+
+# NuGet packages
+*.nupkg
+packages/
+*.snupkg
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+
+# Publish profiles
+Properties/PublishProfiles/
+
+# IIS / web server files
+_IISExpress/
+*.vspscc
+
+# Resharper / Rider
+_ReSharper*/
+*.DotSettings.user
+
+# Other IDE-specific
+.idea/
+.vscode/
+
+# ASP.NET scaffolding
+ScaffoldingReadMe.txt
