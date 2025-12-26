@@ -1,0 +1,16 @@
+C:\Users\Lenovo\Desktop\c#\finall project\HomeYar\HomeYar.Domain.Service.Service\bin\Debug\net9.0\HomeYar.Domain.Service.Service.deps.json
+C:\Users\Lenovo\Desktop\c#\finall project\HomeYar\HomeYar.Domain.Service.Service\bin\Debug\net9.0\HomeYar.Domain.Service.Service.dll
+C:\Users\Lenovo\Desktop\c#\finall project\HomeYar\HomeYar.Domain.Service.Service\bin\Debug\net9.0\HomeYar.Domain.Service.Service.pdb
+C:\Users\Lenovo\Desktop\c#\finall project\HomeYar\HomeYar.Domain.Service.Service\bin\Debug\net9.0\HomeYar.Domain.Core.dll
+C:\Users\Lenovo\Desktop\c#\finall project\HomeYar\HomeYar.Domain.Service.Service\bin\Debug\net9.0\HomeYar.Domain.Core.pdb
+C:\Users\Lenovo\Desktop\c#\finall project\HomeYar\HomeYar.Domain.Service.Service\obj\Debug\net9.0\HomeYar.Domain.Service.Service.csproj.AssemblyReference.cache
+C:\Users\Lenovo\Desktop\c#\finall project\HomeYar\HomeYar.Domain.Service.Service\obj\Debug\net9.0\HomeYar.Domain.Service.Service.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo\Desktop\c#\finall project\HomeYar\HomeYar.Domain.Service.Service\obj\Debug\net9.0\HomeYar.Domain.Service.Service.AssemblyInfoInputs.cache
+C:\Users\Lenovo\Desktop\c#\finall project\HomeYar\HomeYar.Domain.Service.Service\obj\Debug\net9.0\HomeYar.Domain.Service.Service.AssemblyInfo.cs
+C:\Users\Lenovo\Desktop\c#\finall project\HomeYar\HomeYar.Domain.Service.Service\obj\Debug\net9.0\HomeYar.Domain.Service.Service.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\Desktop\c#\finall project\HomeYar\HomeYar.Domain.Service.Service\obj\Debug\net9.0\HomeYar.Domain.Service.Service.sourcelink.json
+C:\Users\Lenovo\Desktop\c#\finall project\HomeYar\HomeYar.Domain.Service.Service\obj\Debug\net9.0\HomeYar..1465DBF5.Up2Date
+C:\Users\Lenovo\Desktop\c#\finall project\HomeYar\HomeYar.Domain.Service.Service\obj\Debug\net9.0\HomeYar.Domain.Service.Service.dll
+C:\Users\Lenovo\Desktop\c#\finall project\HomeYar\HomeYar.Domain.Service.Service\obj\Debug\net9.0\refint\HomeYar.Domain.Service.Service.dll
+C:\Users\Lenovo\Desktop\c#\finall project\HomeYar\HomeYar.Domain.Service.Service\obj\Debug\net9.0\HomeYar.Domain.Service.Service.pdb
+C:\Users\Lenovo\Desktop\c#\finall project\HomeYar\HomeYar.Domain.Service.Service\obj\Debug\net9.0\ref\HomeYar.Domain.Service.Service.dll

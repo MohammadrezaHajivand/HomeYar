@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("HomeYar.Domain.AppService")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2ee512ebaf28a34c0710ad1b3fbbdcc4287d3dd1")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+49ae3f0152884e225201f6cf5b56d1434d352c20")]
 [assembly: System.Reflection.AssemblyProductAttribute("HomeYar.Domain.AppService")]
 [assembly: System.Reflection.AssemblyTitleAttribute("HomeYar.Domain.AppService")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

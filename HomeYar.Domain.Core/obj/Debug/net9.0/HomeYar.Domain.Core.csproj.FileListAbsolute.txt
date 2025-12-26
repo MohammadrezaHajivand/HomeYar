@@ -1,0 +1,13 @@
+C:\Users\Lenovo\Desktop\c#\finall project\HomeYar\HomeYar.Domain.Core\obj\Debug\net9.0\HomeYar.Domain.Core.csproj.AssemblyReference.cache
+C:\Users\Lenovo\Desktop\c#\finall project\HomeYar\HomeYar.Domain.Core\obj\Debug\net9.0\HomeYar.Domain.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo\Desktop\c#\finall project\HomeYar\HomeYar.Domain.Core\obj\Debug\net9.0\HomeYar.Domain.Core.AssemblyInfoInputs.cache
+C:\Users\Lenovo\Desktop\c#\finall project\HomeYar\HomeYar.Domain.Core\obj\Debug\net9.0\HomeYar.Domain.Core.AssemblyInfo.cs
+C:\Users\Lenovo\Desktop\c#\finall project\HomeYar\HomeYar.Domain.Core\obj\Debug\net9.0\HomeYar.Domain.Core.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\Desktop\c#\finall project\HomeYar\HomeYar.Domain.Core\obj\Debug\net9.0\HomeYar.Domain.Core.sourcelink.json
+C:\Users\Lenovo\Desktop\c#\finall project\HomeYar\HomeYar.Domain.Core\bin\Debug\net9.0\HomeYar.Domain.Core.deps.json
+C:\Users\Lenovo\Desktop\c#\finall project\HomeYar\HomeYar.Domain.Core\bin\Debug\net9.0\HomeYar.Domain.Core.dll
+C:\Users\Lenovo\Desktop\c#\finall project\HomeYar\HomeYar.Domain.Core\bin\Debug\net9.0\HomeYar.Domain.Core.pdb
+C:\Users\Lenovo\Desktop\c#\finall project\HomeYar\HomeYar.Domain.Core\obj\Debug\net9.0\HomeYar.Domain.Core.dll
+C:\Users\Lenovo\Desktop\c#\finall project\HomeYar\HomeYar.Domain.Core\obj\Debug\net9.0\refint\HomeYar.Domain.Core.dll
+C:\Users\Lenovo\Desktop\c#\finall project\HomeYar\HomeYar.Domain.Core\obj\Debug\net9.0\HomeYar.Domain.Core.pdb
+C:\Users\Lenovo\Desktop\c#\finall project\HomeYar\HomeYar.Domain.Core\obj\Debug\net9.0\ref\HomeYar.Domain.Core.dll
